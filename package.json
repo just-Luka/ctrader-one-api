@@ -1,0 +1,61 @@
+{
+  "name": "ctrader-one-api",
+  "version": "0.1.0",
+  "description": "Zero-dependency TypeScript client for the cTrader Open API: authenticate, read accounts, stream quotes and place orders over JSON WebSocket.",
+  "license": "MIT",
+  "author": "just-Luka",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/just-Luka/ctrader-one-api.git"
+  },
+  "homepage": "https://github.com/just-Luka/ctrader-one-api#readme",
+  "bugs": {
+    "url": "https://github.com/just-Luka/ctrader-one-api/issues"
+  },
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    }
+  },
+  "bin": {
+    "ctrader-one-api": "./dist/cli.js"
+  },
+  "files": [
+    "dist",
+    "protos/LICENSE"
+  ],
+  "sideEffects": false,
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "generate": "node scripts/generate.mjs",
+    "build": "tsc -p tsconfig.build.json",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "test:live": "CTRADER_LIVE_TEST=1 vitest run test/live.test.ts",
+    "prepublishOnly": "npm run typecheck && npm test && npm run build"
+  },
+  "keywords": [
+    "ctrader",
+    "ctrader-open-api",
+    "open-api",
+    "spotware",
+    "trading",
+    "forex",
+    "cfd",
+    "websocket",
+    "typescript",
+    "zero-dependency"
+  ],
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.6.0",
+    "vitest": "^5.1.0"
+  }
+}
