@@ -16,10 +16,16 @@ Spotware Systems Ltd. Trading carries risk; test on a demo account first.
 
 ## Status
 
-Version 0.1.0, not yet published to npm. The connection layer is tested
+Version 0.1.0. The connection layer is tested
 against Spotware's demo server. The authenticated flows (accounts, quotes,
 orders) are covered by unit tests against a simulated server and have **not
 yet been run against a real trading account**. See [What is tested](#what-is-tested).
+
+## Install
+
+```sh
+npm install ctrader-one-api
+```
 
 ## Before you start
 
